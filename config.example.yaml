@@ -1,0 +1,24 @@
+# 示例配置。所有数字均为示例。
+# 用法：python -m cooldown_tracker --config config.example.yaml <子命令> ...
+# 未写出的参数用默认值（基准 60 秒示例、倍率 2 示例、上限 3600 秒示例）。
+backoff_base_seconds: 60      # 示例
+backoff_factor: 2             # 示例
+backoff_cap_seconds: 3600     # 示例
+default_cooldown_seconds: 60  # 示例
+ledger_path: ./run-data/cooldown-ledger.jsonl  # 示例路径
+lanes:
+  lane-a:
+    backoff_base_seconds: 60      # 示例
+    backoff_factor: 2             # 示例
+    backoff_cap_seconds: 3600     # 示例
+    default_cooldown_seconds: 60  # 示例
+  lane-b:
+    backoff_base_seconds: 60      # 示例
+    backoff_factor: 2             # 示例
+    backoff_cap_seconds: 3600     # 示例
+    default_cooldown_seconds: 60  # 示例
+  lane-c:
+    backoff_base_seconds: 60      # 示例
+    backoff_factor: 2             # 示例
+    backoff_cap_seconds: 3600     # 示例
+    default_cooldown_seconds: 60  # 示例
